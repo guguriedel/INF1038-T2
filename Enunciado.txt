@@ -1,0 +1,9 @@
+Trabalho Dupla ou Individual - prazo 04/dezembro
+
+Nesta última tarefa, utilize o dataset que o grupo escolheu e realize uma análise utilizando aprendizado não supervisionado. Verifique quais algoritmos performam melhor e procure explicar qual o motivo de obter este resultado.
+
+Como o dataset original possui uma coluna de "classe" (que é a resposta para o algoritmo), não utilize-a para calcular os agrupamentos. Após tê-los calculado, utilize a classe para verificar a taxa de acerto e se os indivíduos estão nos agrupamentos aos quais deveriam pertencer.
+
+Também faça as análises de quantidade de agrupamentos (independente do número de classes previsto) e resultado: Inércia, Silhouette, Índice Calinski-Harabasz, estabilidade, homogeneidade,completude e aleatoriedade.
+
+Ao final, entregue o arquivo Jupyter Notebook e um PDF contendo o relatório escrito. O relatório deve descrever as impressões, insights, ideias e percepções que entendeu da base e resulados. Tente explicar os motivos pelos quais os dados obtidos foram bons e ruins.
