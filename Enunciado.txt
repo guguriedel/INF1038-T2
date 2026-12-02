@@ -7,3 +7,187 @@ Como o dataset original possui uma coluna de "classe" (que é a resposta para o 
 Também faça as análises de quantidade de agrupamentos (independente do número de classes previsto) e resultado: Inércia, Silhouette, Índice Calinski-Harabasz, estabilidade, homogeneidade,completude e aleatoriedade.
 
 Ao final, entregue o arquivo Jupyter Notebook e um PDF contendo o relatório escrito. O relatório deve descrever as impressões, insights, ideias e percepções que entendeu da base e resulados. Tente explicar os motivos pelos quais os dados obtidos foram bons e ruins.
+
+Roteiro para o Trabalho P2 — Aprendizado Não Supervisionado
+Modalidade: Individual ou em dupla
+Prazo de entrega: 04 de dezembro
+Entregáveis: Jupyter Notebook (.ipynb) e relatório escrito (.pdf)
+
+Objetivo do trabalho
+Utilizar o dataset escolhido no trabalho anterior para realizar uma análise de aprendizado não supervisionado, investigando a existência de agrupamentos naturais e comparando o desempenho de diferentes algoritmos.
+
+A variável-alvo (classe) do dataset original não deverá ser utilizada na construção dos agrupamentos, na seleção de atributos ou no ajuste dos hiperparâmetros. Somente após a definição dos agrupamentos, as classes originais deverão ser utilizadas para avaliar a correspondência entre os resultados obtidos e as classes conhecidas.
+
+Espera-se que o trabalho demonstre a capacidade de identificar padrões, comparar algoritmos, avaliar agrupamentos e interpretar criticamente os resultados obtidos.
+
+Não é preciso repetir a análise exploratória e a redução/seleção de atributos no relatório se for usar a base anterior (apenas se decidir por uma base nova). Uilize a redução/análise do exercício anterior - apenas mencione no texto e use como partida.
+
+01 | Análise e Preparação dos Dados
+Apresente brevemente o dataset e suas principais características.
+
+Revise as análises estatísticas e exploratórias realizadas no trabalho anterior.
+
+Identifique características que possam favorecer ou dificultar a formação de agrupamentos.
+
+Avalie a necessidade de limpeza, tratamento de outliers, normalização e padronização.
+
+Investigue a influência da distribuição e da escala dos atributos sobre as medidas de distância e similaridade.
+
+Justifique os procedimentos de preparação adotados.
+
+O que se espera: compreender como as características dos dados e sua preparação influenciam a formação dos agrupamentos.
+
+02 | Seleção e Redução de Atributos
+Identifique atributos irrelevantes ou redundantes.
+
+Experimente técnicas de seleção de atributos que não utilizem a variável-alvo.
+
+Experimente técnicas de redução dimensional, como PCA, Kernel PCA, Sparse PCA ou SVD.
+
+Utilize técnicas de visualização dimensional, quando pertinentes.
+
+Compare os resultados utilizando os atributos originais e após a seleção ou redução dimensional.
+
+Justifique as escolhas realizadas.
+
+O que se espera: avaliar como diferentes representações dos dados influenciam a qualidade dos agrupamentos.
+
+03 | Algoritmos de Agrupamento
+Experimente e compare algoritmos de diferentes famílias, como:
+
+Centroides: K-Means e K-Medoids.
+
+Hierárquicos: Agglomerative Clustering.
+
+Densidade: DBSCAN, OPTICS e HDBSCAN.
+
+Probabilísticos: Gaussian Mixture Models.
+
+Outros: Spectral Clustering, Mean Shift e BIRCH.
+
+Compare pelo menos três algoritmos, investigando diferentes hiperparâmetros, medidas de distância e estratégias de preparação dos dados, quando aplicáveis.
+
+O que se espera: compreender as diferenças entre os algoritmos e explicar por que determinados métodos apresentam melhores resultados para o dataset escolhido.
+
+04 | Quantidade de Agrupamentos
+Investigue diferentes quantidades de agrupamentos, independentemente do número de classes originais.
+
+Utilize o método do cotovelo, Inércia, Silhouette e Calinski-Harabasz, quando aplicáveis.
+
+Utilize dendrogramas, AIC e BIC, conforme o algoritmo escolhido.
+
+Analise a influência dos hiperparâmetros sobre a quantidade de agrupamentos.
+
+Avalie a distribuição das instâncias entre os grupos.
+
+Justifique a quantidade de agrupamentos considerada mais adequada.
+
+O que se espera: investigar se a estrutura natural dos dados corresponde ou não à quantidade de classes originalmente definida.
+
+05 | Avaliação dos Agrupamentos
+Avaliação interna
+Avalie a qualidade dos agrupamentos sem utilizar as classes originais:
+
+Inércia.
+
+Coeficiente de Silhouette.
+
+Índice Calinski-Harabasz.
+
+Analise a compactação, separação, sobreposição e distribuição das instâncias nos agrupamentos, considerando as limitações de cada métrica.
+
+Estabilidade e aleatoriedade
+Realize múltiplas execuções utilizando diferentes sementes aleatórias, quando aplicável.
+
+Avalie a estabilidade dos agrupamentos diante de alterações nos hiperparâmetros e de reamostragens dos dados.
+
+Compare os resultados utilizando médias, desvios padrão e métricas de concordância entre partições.
+
+Compare os resultados com agrupamentos gerados aleatoriamente.
+
+Avaliação externa
+Após a definição dos agrupamentos, utilize as classes originais para avaliar os resultados:
+
+Taxa de acerto, considerando a correspondência entre grupos e classes.
+Homogeneidade.
+
+Completude.
+
+Adjusted Rand Index (ARI).
+
+Investigue quais classes foram agrupadas corretamente, quais foram subdivididas e quais foram reunidas em um mesmo agrupamento.
+
+O que se espera: compreender a qualidade, a estabilidade e a correspondência dos agrupamentos com as classes originais. Uma baixa correspondência não significa necessariamente que o agrupamento seja inadequado.
+
+06 | Comparação e Interpretação dos Resultados
+Compare os algoritmos e as configurações experimentadas.
+
+Avalie o impacto da preparação, seleção e redução de atributos.
+
+Compare as métricas internas e externas.
+
+Caracterize os agrupamentos a partir das propriedades estatísticas de seus atributos.
+
+Identifique padrões, subgrupos, sobreposições e comportamentos inesperados.
+
+Compare as descobertas com os resultados do trabalho de aprendizado supervisionado.
+
+Explique os possíveis motivos pelos quais determinados algoritmos apresentaram resultados melhores ou piores.
+
+Identifique limitações e proponha possíveis melhorias.
+
+O que se espera: interpretar os resultados e relacioná-los às características estatísticas e geométricas do dataset.
+
+07 | Entregáveis
+Jupyter Notebook (.ipynb)
+
+O notebook deverá conter todo o processo experimental, incluindo:
+
+Análise e preparação dos dados.
+
+Seleção e redução de atributos.
+
+Aplicação dos algoritmos de agrupamento.
+
+Investigação da quantidade de agrupamentos.
+
+Avaliação interna, externa e de estabilidade.
+
+Comparações, gráficos e resultados.
+
+Comentários e justificativas das decisões.
+
+O notebook deverá ser organizado, executável e reproduzível.
+
+Relatório escrito (.pdf)
+
+O relatório deverá apresentar:
+
+Descrição do dataset e objetivo do trabalho.
+
+Metodologia e justificativas das escolhas.
+
+Comparação dos algoritmos e agrupamentos.
+
+Análise e interpretação dos resultados.
+
+Principais descobertas, limitações e conclusões.
+
+O relatório não deverá ser apenas uma reprodução do código ou das saídas do notebook. Deverá apresentar as impressões, insights, ideias e percepções desenvolvidas durante a análise.
+
+Orientações finais
+Priorize a qualidade da análise, e não a quantidade de algoritmos executados.
+
+Aproveite as análises realizadas no trabalho anterior.
+
+Não utilize as classes originais para orientar a construção dos agrupamentos.
+
+Não limite a quantidade de agrupamentos ao número de classes existentes.
+
+Justifique as técnicas, os parâmetros e as métricas utilizados.
+
+Investigue e explique tanto os resultados positivos quanto os negativos.
+
+Não considere a correspondência com as classes originais como o único critério de sucesso.
+
+O principal objetivo do trabalho não é obter as melhores métricas, mas compreender a estrutura dos dados, interpretar os agrupamentos encontrados e explicar os resultados alcançados.
